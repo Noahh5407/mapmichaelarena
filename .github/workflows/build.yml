@@ -1,4 +1,4 @@
-Build 3DS
+name: Build 3DS
 on: [push, workflow_dispatch]
 jobs:
   build:
