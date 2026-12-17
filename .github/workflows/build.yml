@@ -4,6 +4,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container: devkitpro/devkitarm
+    defaults:
+      run:
+        working-directory: mm3ds
     steps:
       - uses: actions/checkout@v4
       - name: Install build tools
@@ -30,5 +33,5 @@ jobs:
         with:
           name: map-michael-arena
           path: |
-            map-michael-arena.3dsx
-            map-michael-arena.cia
+            mm3ds/map-michael-arena.3dsx
+            mm3ds/map-michael-arena.cia
