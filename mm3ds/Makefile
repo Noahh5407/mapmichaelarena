@@ -9,6 +9,7 @@ CFLAGS  := -Wall -O3 -mword-relocations -ffunction-sections $(ARCH) -D__3DS__ -I
 LDFLAGS := -specs=3dsx.specs $(ARCH)
 SOURCES := source/main.c source/game.c source/gfx.c source/audio.c source/wav.c
 OBJECTS := $(SOURCES:.c=.o)
+DEPSDIR := .
 
 all: $(TARGET).3dsx
 
